@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.3.4](https://github.com/Haki0x/Sparkfire/compare/v0.3.3...v0.3.4) (2026-12-13)
+
+
+### Documentation
+
+* **readme:** add model, support and contact badges ([d2ea28d](https://github.com/Haki0x/Sparkfire/commit/d2ea28d228d78419924d991060d5fdd03c881d8a))
+* update GitHub, X, and Hugging Face links to Haki0x ([91ae43f](https://github.com/Haki0x/Sparkfire/commit/91ae43f1500e3e819ce384237d293f00ad9c3a7d))
+* update Ko-fi badge link to ko-fi.com/haki0x ([0440cb0](https://github.com/Haki0x/Sparkfire/commit/0440cb0f5a85869f468bcc318c2a4044002ba1c6))
+
 ## [0.3.3](https://github.com/MovieMaker93/Sparkfire/compare/v0.3.2...v0.3.3) (2026-10-13)
 
 
